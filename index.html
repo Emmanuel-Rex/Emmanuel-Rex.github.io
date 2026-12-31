@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emmanuel Chinonso Nwite | Portfolio</title>
+<meta name="description" content="Portfolio of Emmanuel Chinonso Nwite, Computer Engineer and technology professional: experience, projects, training and contact.">
+<meta property="og:title" content="Emmanuel Chinonso Nwite | Computer Engineer">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="Portfolio website of a computer engineer, styled as a glowing network, with an about page, experience, expertise, projects, gallery, education, training, a career timeline, hire options and a CV download.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+/* one night-time network: indigo room, patch-cable colors, paper for the writing */
+:root{color-scheme:dark;--bg:#12103a;--panel:#1d1a52;--line:#38347f;--ink:#f4f2ff;--muted:#b9b5e6;--gold:#ffc857;--coral:#ff6f91;--cyan:#5ce1e6;--paper:#fbf8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}h2{font-size:clamp(38px,6vw,68px);font-weight:750;letter-spacing:-.02em;margin-bottom:12px}
+a{color:var(--cyan)}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}section{padding:100px 0 0;scroll-margin-top:60px}.lede{color:var(--muted);margin:0 0 40px;max-width:52ch}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;border:1px solid var(--line);background:#ffffff0d;color:var(--ink);font-weight:600;font-size:16px;text-decoration:none}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1b1640}.btn.off{border-style:dashed;color:var(--muted);cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:#12103ae6;backdrop-filter:blur(12px);border-bottom:1px solid #38347f80}
+.top .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:14px;font-size:16px}.top b{margin-right:auto}.top a{color:var(--ink);text-decoration:none}.top a:hover{color:var(--gold)}
+.hero{background:radial-gradient(60% 70% at 78% 40%,#4b2f9c99,transparent),radial-gradient(40% 50% at 8% 90%,#ff6f9133,transparent)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding-block:56px}
+h1{font-size:clamp(40px,5.4vw,70px);font-weight:800;letter-spacing:-.035em;overflow-wrap:anywhere}.hero h3{font:400 clamp(22px,2.4vw,29px)/1.35 Newsreader,serif;margin:20px 0 14px;color:var(--gold)}.hero p{color:var(--muted);margin:0 0 30px;max-width:46ch}
+.sample{display:inline-block;border:1px solid var(--coral);color:var(--coral);border-radius:8px;font-size:14px;padding:3px 10px;margin-bottom:20px}
+.map{position:relative;aspect-ratio:1;width:100%;max-width:540px;margin:auto}.map svg{position:absolute;inset:0;width:100%;height:100%}
+.flow{stroke-dasharray:2 22;stroke-linecap:round;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-48}}
+.node,.core{position:absolute;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;text-align:center;text-decoration:none}
+.node{width:23%;padding:2px;aspect-ratio:1;background:var(--panel);border:3px solid var(--c);color:var(--ink);font-size:clamp(10.5px,1.3vw,15px);font-weight:700;box-shadow:0 0 34px -6px var(--c);transition:transform .2s}.node:hover,.node:focus-visible{transform:translate(-50%,-50%) scale(1.12);background:var(--c);color:#1b1640}
+.core{left:50%;top:50%;width:31%;aspect-ratio:1;background:linear-gradient(140deg,var(--gold),var(--coral));color:#1b1640;font-size:clamp(30px,5vw,56px);font-weight:800;overflow:hidden;box-shadow:0 0 0 12px #ffc8571f,0 0 70px #ff6f9166}.core img{width:100%;height:100%;object-fit:cover}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<div class="top"><nav class="wrap" aria-label="Sections"><b id="brand"></b><a href="#aboutme">About me</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#publications" id="pubnav">Publications</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#education">Education</a><a href="#journey">Journey</a><a href="#contact">Hire me</a></nav></div>
+<header class="hero"><div class="wrap"><div><h1 id="name"></h1><h3 id="headline"></h3><p id="about"></p><div class="row" id="heroLinks"></div></div><div class="map" id="map"></div></div></header>
+<main class="wrap">
+<section id="aboutme">
+<style>.me{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:56px;align-items:start}
+.portrait{aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,#4b2f9c,#ff6f91);display:grid;place-items:center;box-shadow:18px 18px 0 var(--panel);text-align:center;font-weight:600}.portrait img{width:100%;height:100%;object-fit:cover}
+.story p{font:400 22px/1.65 Newsreader,serif;margin:0 0 18px}.skills{margin:26px 0;padding:0;list-style:none}.skills li{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 16px;font-size:16px}
+@media(max-width:760px){.me{grid-template-columns:1fr;gap:36px}}</style>
+<div class="me"><div class="portrait" id="portrait"></div><div class="story"><h2>About me</h2><div id="story"></div><div class="row"><button class="btn gold cv" type="button">Download my CV</button><a class="btn" href="#contact">Hire me</a></div></div></div></section>
+<section id="experience">
+<style>.xp{display:grid;gap:18px}.job{display:grid;grid-template-columns:240px 1fr;gap:28px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px}.job .when{color:var(--gold);font-weight:700}.job h3{font-size:27px}.job h4{margin:8px 0;color:var(--cyan);font-size:17px}.job p,.job ul{color:var(--muted);margin:0 0 8px}.job ul{padding-left:20px}@media(max-width:760px){.job{grid-template-columns:1fr;gap:10px}}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:64px}.area{border:1px solid var(--line);border-radius:22px;padding:26px}.area h3{font-size:22px}.area p{color:var(--muted);font-size:16px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.tags span{background:#ffffff12;border-radius:99px;padding:3px 12px;font-size:14px}</style>
+<h2>Experience</h2><p class="lede">Technology leadership, institutional ICT, teaching and consulting.</p><div class="xp" id="xp"></div><div class="areas" id="areas"></div></section>
+<section id="achievements">
+<style>.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.win{border:1px solid var(--line);border-radius:20px;padding:28px;background:linear-gradient(160deg,var(--panel),#2a1f63)}.win b{font-size:44px;line-height:1;color:var(--gold);display:block;margin-bottom:14px}.win h3{font-size:25px}.win p{color:var(--muted);margin:8px 0 0}</style>
+<h2>Achievements and records</h2><p class="lede">Highlights so far.</p><div class="wins" id="wins"></div></section>
+<section id="publications">
+<style>.pubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}.paper{background:var(--paper);color:#1b1640;border-radius:6px;padding:34px;border-top:8px solid var(--coral);box-shadow:14px 14px 0 #ffffff14;display:flex;flex-direction:column;gap:14px;align-items:flex-start}.paper h3{font:600 32px/1.2 Newsreader,serif}.paper span{color:#56527d}.paper a{color:#3a249c;font-weight:700}.paper .btn.off{color:#56527d;border-color:#56527d}</style>
+<h2>Publications</h2><p class="lede">Papers and articles, with a link to read each one.</p><div class="pubs" id="pubs"></div></section>
+<section id="projects">
+<style>.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:28px}.proj article{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .25s,box-shadow .25s}.proj article:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px #ff6f9188}.proj svg,.proj img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.proj div.t{padding:24px}.proj h3{font-size:30px}.proj p{color:var(--muted);margin:10px 0 18px}</style>
+<h2>Projects</h2><p class="lede">Engineering and technology work aimed at real problems.</p><div class="proj" id="work"></div></section>
+<section id="gallery">
+<style>.filters{margin-bottom:26px}.filters [aria-pressed="true"]{background:var(--gold);color:#1b1640;border-color:var(--gold)}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;grid-auto-flow:dense;gap:14px}.shot{position:relative;border:0;padding:0;border-radius:18px;overflow:hidden;background:var(--panel)}.shot.big{grid-column:span 2;grid-row:span 2}.shot.wide{grid-column:span 2}.shot svg,.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.shot:hover svg,.shot:hover img{transform:scale(1.08)}.shot small{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;text-align:left;font-size:16px;font-weight:600;background:linear-gradient(transparent,#0b0926ee)}
+.shot.photo img{object-fit:contain}
+@media(max-width:760px){.wall{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
+dialog{width:min(980px,calc(100% - 20px));padding:14px;border:1px solid var(--line);border-radius:20px;background:var(--panel);color:var(--ink)}dialog::backdrop{background:#08061fe8}dialog svg,dialog img{display:block;width:100%;max-height:68vh;border-radius:10px}dialog img{object-fit:contain}.bar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:12px}.bar p{margin:0 auto 0 0;align-self:center}</style>
+<h2>Gallery</h2><p class="lede">Areas of hands-on work: repairs, networking and projects.</p><div class="row filters" id="filters"></div><div class="wall" id="wall"></div>
+<dialog id="box" aria-label="Photo viewer"><div id="big"></div><div class="bar"><p id="cap"></p><button class="btn" id="prev">Previous</button><button class="btn" id="next">Next</button><button class="btn gold" id="close">Close</button></div></dialog></section>
+<section id="education">
+<style>.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}.degree{background:var(--paper);color:#1b1640;border-radius:8px;padding:30px;border-top:8px solid var(--cyan)}.degree b{color:#3a249c}.degree h3{font:600 27px/1.25 Newsreader,serif;margin:6px 0 10px}.degree p{margin:0 0 6px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:24px}.cert{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:18px 20px}.cert h3{font-size:17px;line-height:1.3}.cert p{margin:6px 0 0;color:var(--muted);font-size:15px}</style>
+<h2>Education and training</h2><p class="lede">Academic foundation and continuing development.</p><div class="edu" id="edu"></div><div class="certs" id="certs"></div></section>
+<section id="journey">
+<style>.path{position:relative;padding:10px 0}.cable,.lit{position:absolute;left:50%;top:0;width:8px;margin-left:-4px;border-radius:8px;background:var(--line);height:100%}.lit{background:linear-gradient(var(--cyan),var(--gold),var(--coral));height:0;box-shadow:0 0 24px var(--gold)}
+.stop{position:relative;width:calc(50% - 46px);margin-bottom:30px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 26px;transition:border-color .4s,box-shadow .4s}.stop:nth-of-type(odd){margin-left:calc(50% + 46px)}.stop b{display:block;font-size:46px;line-height:1;color:var(--gold)}
+.stop::after{content:"";position:absolute;top:30px;left:-58px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--line)}.stop:nth-of-type(even)::after{left:auto;right:-58px}.stop.on{border-color:var(--gold);box-shadow:0 0 40px -14px var(--gold)}.stop.on::after{border-color:var(--gold);background:var(--gold)}
+@media(max-width:700px){.cable,.lit{left:12px}.stop,.stop:nth-of-type(odd){width:auto;margin-left:44px}.stop::after,.stop:nth-of-type(even)::after{left:-44px;right:auto}}</style>
+<h2>My journey</h2><p class="lede">From the first stop to today. Scroll and follow the signal.</p><div class="path" id="path"><div class="cable"></div><div class="lit" id="lit"></div></div></section>
+<section id="contact">
+<style>#contact{padding-bottom:80px}.hire{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}.offer{border-radius:26px;padding:36px;color:#1b1640;background:var(--gold);display:flex;flex-direction:column;align-items:flex-start;gap:14px}.offer+.offer{background:var(--coral)}.offer h3{font-size:34px}.offer p{margin:0 0 10px}.offer .btn{background:#1b1640;border-color:#1b1640;color:#fff}.offer .btn.off{background:transparent;color:#1b1640;border-color:#1b1640}.reach{margin-top:26px;align-items:center}</style>
+<h2>Hire me</h2><p class="lede">Tell me what you need and when you need it.</p>
+<div class="hire"><div class="offer"><h3>I have a project</h3><p>Repairs, maintenance, network setup or software.</p><div class="row" id="forProject"></div></div>
+<div class="offer"><h3>I have a job</h3><p>Full-time, part-time, contract or internship roles.</p><div class="row" id="forJob"></div></div></div>
+<div class="row reach" id="contacts"></div></section>
+<dialog id="cvbox" aria-labelledby="cvt"><h3 id="cvt">Your CV</h3><p id="cvnote"></p><pre id="cvtext" style="white-space:pre-wrap;max-height:55vh;overflow:auto;font:15px/1.5 system-ui"></pre><div class="bar"><button class="btn" id="cvcopy">Copy text</button><button class="btn gold" id="cvclose">Close</button></div></dialog>
+</main>
+<footer class="wrap" style="padding-bottom:40px;color:var(--muted);font-size:15px">© <span id="yr"></span> Emmanuel Chinonso Nwite</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+// ===== EDIT THIS PART ONLY. Leave a link or image as "" until you have it. =====
+const ME={name:"Emmanuel Chinonso Nwite",initials:"EN",
+photo:"photo.jpg",face:"face.jpg", // your portrait and the round close-up
+tag:"Computer Engineer and Technology Professional",
+headline:"Engineering technology. Building intelligent solutions. Solving real-world problems.",
+about:"A multidisciplinary technology professional working across computer engineering, ICT management, software quality, embedded systems and technology-driven problem solving.",
+github:"https://github.com/Emmanuel-Rex",linkedin:"https://linkedin.com/in/emmanuelnwite",
+email:"nwitechinonso@gmail.com",whatsapp:"2348140687031",
+story:["My name is Emmanuel Chinonso Nwite. I am a Computer Engineer with a multidisciplinary approach to technology, combining engineering knowledge, practical ICT experience and an interest in building solutions that address real operational and societal challenges.",
+"My professional work spans ICT administration, institutional technology systems, software testing, computer networking, embedded systems and the Internet of Things. I am particularly interested in how technology can improve organisational processes, strengthen service delivery and solve practical problems.",
+"I have worked in academic and institutional environments, supporting technology infrastructure, digital systems, academic operations and technical teams. I also enjoy developing and coordinating technology projects that bring hardware, software and real-world needs together.",
+"I believe in continuous learning, disciplined engineering and building technology that is useful, reliable and sustainable."]};
+const EXPERTISE=[
+{title:"ICT Management and Infrastructure",text:"Managing institutional technology environments, supporting users and maintaining digital infrastructure and information systems.",tags:["ICT Administration","Networking","System Support","CBT Systems","Biometrics","Digital Records"]},
+{title:"Software Testing and Quality",text:"Applying software testing concepts and structured quality practices to improve software reliability and system performance.",tags:["Software Testing","Test Automation","Quality Assurance","Agile","Scrum","Kanban"]},
+{title:"Embedded Systems and IoT",text:"Exploring the integration of hardware, sensors, microcontrollers and software to create connected and responsive systems.",tags:["ESP32","Microcontrollers","Sensors","IoT","Electronics","Automation"]},
+{title:"Data Analysis",text:"Working with data concepts and analytical tools to support interpretation, reporting and informed decision-making.",tags:["SQL","Python","Power BI","Data Analysis","Visualisation"]},
+{title:"Artificial Intelligence",text:"Developing knowledge in data science, machine learning and intelligent systems, with an interest in practical engineering applications.",tags:["Machine Learning","Data Science","AI Concepts","Intelligent Systems"]},
+{title:"Technical Leadership and Delivery",text:"Coordinating technical activities, supporting teams, planning technology deployments and aligning systems with organisational needs.",tags:["Team Coordination","Project Planning","Technical Support","Documentation","Digital Transformation"]}];
+const RIMTECH="Raindrops Institute of Management Technology (RIMTECH)";
+const EXPERIENCE=[
+{when:"January 2023 to present",role:"Director of ICT and Chief Technologist",org:RIMTECH,text:"Responsible for institutional ICT operations, technology infrastructure and the deployment and support of digital systems.",points:["Led institutional ICT operations and technology infrastructure.","Coordinate ICT operations and provide technical direction for institutional technology services.","Support the deployment and maintenance of CBT platforms, biometric systems and academic information systems.","Support admissions, examinations, academic records and other digital institutional processes.","Oversee networking deployment, troubleshooting and technology support.","Contribute to institutional digital transformation and technology planning."]},
+{when:"February 2023 to present",role:"Lecturer",org:RIMTECH,text:"Contributed to teaching, academic delivery and student development.",points:[]},
+{when:"February 2024 to December 2024",role:"Acting Dean of Academics",org:RIMTECH,text:"Supported academic administration, coordination and quality assurance across the institution.",points:["Coordinated academic activities involving more than 20 lecturers.","Supported academic scheduling and institutional compliance activities.","Contributed to NUC and NBTE accreditation preparation.","Assisted with academic planning, documentation and coordination."]},
+{when:"Consulting engagement",role:"ICT Consultant",org:"College of Health Technology, Ogboro",text:"Provide ICT support and technical consulting, including system troubleshooting, maintenance and assistance with institutional technology operations.",points:[]}];
+const EDUCATION=[
+{year:2022,title:"B.Eng. Computer Engineering",org:"Institut Africain d'Informatique et de Communication (IAEC), Togo",grade:"Second Class Honours (Upper Division)"},
+{year:2019,title:"National Diploma, Computer Engineering",org:"Akanu Ibiam Federal Polytechnic, Unwana, Nigeria",grade:"Upper Credit"}];
+const TRAINING=[
+{title:"Embedded Systems and IoT Internship",org:"PanTech Dynamics",year:"2026"},
+{title:"Data Science and Artificial Intelligence",org:"PanTech Dynamics",year:"2026"},
+{title:"Data Science and Artificial Intelligence",org:"NBTE / Cisco",year:"Ongoing"},
+{title:"Data Analysis",org:"Bloomy",year:"2025"},
+{title:"Software Testing and Automation",org:"Skylink Impact UK",year:"2024"},
+{title:"Open and Distance Learning",org:"OASIS",year:"2024"},
+{title:"SEM Programme",org:"Obafemi Awolowo University",year:"2024"},
+{title:"Computer Maintenance, Repair and Networking",org:"Technical training",year:"2015"}];
+const ACHIEVEMENTS=[
+{year:"3rd",title:"Third Place, CodeFest Hackathon 2025",detail:"Team lead and originator of HydroVigilTech, an IoT-based flood early-warning system. Held at the University of Lagos, 20 November 2025.",link:""},
+{year:"Top 5",title:"Top 5 Finalist, Kodehouz Finance Hackathon 2026",detail:"Team GridNova. Contributed to developing and presenting GridSense AI, an ESP32-based priority load management prototype. The team reached the final stage.",link:""},
+{year:"20+",title:"Lecturers coordinated",detail:"As Acting Dean of Academics at RIMTECH, February to December 2024.",link:""},
+{year:"2022",title:"B.Eng. Computer Engineering",detail:"Second Class Honours (Upper Division).",link:""}];
+// Add publications like {title:"",where:"",year:2026,link:""}. The section appears by itself
+const PUBS=[];
+const PROJECTS=[
+{title:"HydroVigilTech",summary:"An IoT-based flood early-warning solution that monitors environmental conditions to alert communities to potential flooding. It combines local monitoring stations, environmental sensors, cloud data storage and a real-time dashboard. I originated the idea and led the team. Third Place, CodeFest Hackathon 2025.",tags:["IoT","Sensors","Cloud Data","Dashboard","Team Lead"],image:"codefest-third-place.jpg",art:6,live:"",code:""},
+{title:"GridSense AI",summary:"An ESP32-based intelligent priority load management prototype that automatically disconnects non-critical loads when simulated power demand exceeds a set threshold. I contributed to its development and presentation with Team GridNova. Top 5 Finalist, Kodehouz Finance Hackathon 2026.",tags:["ESP32","Automation","Load Management"],image:"finalist-card.jpg",art:7,live:"",code:""},
+{title:"IoT-Enabled Biometric Attendance System",summary:"An ESP32-based fingerprint attendance system designed for RIMTECH, with fingerprint authentication, an LCD display, buzzer alerts and a proposed SMS notification component for parents and administrators.",tags:["ESP32","Fingerprint Sensor","LCD","IoT"],image:"",art:8,live:"",code:""},
+{title:"Institutional Digital Transformation",summary:"Contributed to digital systems supporting admissions, examinations, academic records, biometric attendance and computer-based testing.",tags:["CBT","Biometrics","Academic Systems"],image:"",art:5,live:"",code:""},
+{title:"ICT Infrastructure and Networking Deployment",summary:"Participated in institutional network deployment, technical maintenance and troubleshooting of computer systems and infrastructure.",tags:["Networking","Maintenance","Troubleshooting"],image:"",art:1,live:"",code:""}];
+// Gallery: add your photo's file name in "image" to replace an illustration
+const PHOTOS=[
+{cat:"Hackathons",caption:"My HydroVigilTech team and I receiving Third Place at CodeFest 2025",image:"codefest-third-place.jpg",art:6},
+{cat:"Hackathons",caption:"Top 5 Finalists at the Kodehouz Finance Hackathon 2026",image:"hackathon-finalist.jpg",art:7},
+{cat:"At work",caption:"At my workspace",image:"workspace.jpg",art:4},
+{cat:"Hardware maintenance",caption:"Hardware maintenance",image:"",art:0},
+{cat:"Networking",caption:"Network deployment",image:"",art:1},
+{cat:"Networking",caption:"Wireless networking",image:"",art:2},
+{cat:"Projects",caption:"Dashboards and data",image:"",art:3},
+{cat:"Hardware maintenance",caption:"System repair and support",image:"",art:4},
+{cat:"Projects",caption:"Software",image:"",art:5}];
+const JOURNEY=[
+{year:2015,text:"Training in computer maintenance, repair and networking"},
+{year:2019,text:"National Diploma in Computer Engineering"},
+{year:2022,text:"B.Eng. in Computer Engineering"},
+{year:2023,text:"Director of ICT, Chief Technologist and Lecturer at RIMTECH"},
+{year:2024,text:"Acting Dean of Academics and software testing training"},
+{year:2025,text:"Third Place at CodeFest Hackathon with HydroVigilTech; data analysis training"},
+{year:2026,text:"Top 5 Finalist at Kodehouz Finance Hackathon with GridSense AI; embedded systems and IoT internship; data science and AI training"}];
+// ===== END OF EDITABLE PART =====
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const link=(label,url,cls="")=>url?`<a class="btn ${cls}" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`:`<span class="btn off">${label}: add link</span>`;
+const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
+
+// illustrated stand-ins until real photos are added
+let uid=0;
+const scene=(a,b,draw)=>{const g="g"+(++uid);return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="300" fill="url(#${g})"/>${draw}<text x="388" y="20" text-anchor="end" font-size="11" fill="#fff" opacity=".8">Illustration</text></svg>`};
+const ART=[
+()=>scene("#0f6b5c","#062b33",rep(12,i=>`<path d="M${i*36} 0v${40+i*53%90}l24 24v260" fill="none" stroke="#3fd6a8" stroke-width="2" opacity=".45"/><circle cx="${i*36}" cy="${40+i*53%90}" r="4" fill="#ffc857"/>`)+`<g transform="translate(130 70)"><rect width="140" height="140" rx="12" fill="#cfd6e6"/><rect x="22" y="22" width="96" height="96" rx="6" fill="#1d1a3d"/><text x="70" y="76" text-anchor="middle" font-size="18" fill="#9fa8c8">CPU</text>${rep(8,i=>`<path d="M${14+i*16} 0v-14M${14+i*16} 140v14M0 ${14+i*16}h-14M140 ${14+i*16}h14" stroke="#ffc857" stroke-width="5"/>`)}</g>`+rep(4,i=>`<rect x="${30+i*22}" y="170" width="13" height="110" rx="3" fill="#141130"/>`)),
+()=>scene("#2c2670","#0d0b2b",rep(5,r=>`<g transform="translate(40 ${22+r*52})"><rect width="320" height="40" rx="6" fill="#3d3890"/>${rep(11,i=>`<rect x="${14+i*24}" y="9" width="17" height="17" rx="2" fill="#0d0b2b"/><circle cx="${22+i*24}" cy="33" r="2.5" fill="${(i+r)%4?"#5cf2a0":"#ffc857"}"><animate attributeName="opacity" values="1;.2;1" dur="${1+(i*7+r*3)%9/5}s" repeatCount="indefinite"/></circle>`)}</g>`)+rep(6,i=>`<path d="M${62+i*48} ${39+i%4*52}C${62+i*48} ${190+i*9} ${330-i*55} 200 ${110+i*38} 310" fill="none" stroke="${["#ffc857","#5ce1e6","#ff6f91"][i%3]}" stroke-width="6" stroke-linecap="round"/>`)),
+()=>scene("#5b3fc4","#1b1650",rep(4,i=>`<path d="M${170-i*34} ${125-i*20}Q200 ${90-i*38} ${230+i*34} ${125-i*20}" fill="none" stroke="#5ce1e6" stroke-width="7" stroke-linecap="round" opacity="${1-i*.2}"/>`)+`<path d="M110 195L85 90M290 195L315 90" stroke="#e8e6ff" stroke-width="11" stroke-linecap="round"/><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".3"/><rect x="75" y="180" width="250" height="68" rx="18" fill="#f4f2ff"/>`+rep(5,i=>`<circle cx="${120+i*32}" cy="214" r="6" fill="${i<4?"#22b978":"#ff6f91"}"/>`)),
+()=>scene("#f4f2ff","#c9c2f5",`<rect x="34" y="34" width="332" height="232" rx="14" fill="#1d1a52"/><circle cx="56" cy="56" r="5" fill="#ff6f91"/><circle cx="74" cy="56" r="5" fill="#ffc857"/>`+rep(3,i=>`<rect x="${54+i*101}" y="76" width="90" height="48" rx="8" fill="#302b7a"/><rect x="${64+i*101}" y="92" width="${44+i*9}" height="12" rx="6" fill="${["#5ce1e6","#ffc857","#ff6f91"][i]}"/>`)+`<path d="M54 232L96 196L138 210L180 168L222 188L264 150L306 166L346 138V246H54z" fill="#5ce1e6" opacity=".25"/><path d="M54 232L96 196L138 210L180 168L222 188L264 150L306 166L346 138" fill="none" stroke="#5ce1e6" stroke-width="4"/>`),
+()=>scene("#ff8a7a","#7a2d6b",`<ellipse cx="200" cy="255" rx="170" ry="18" fill="#000" opacity=".25"/><path d="M95 45h210v150H95z" fill="#1b1640"/><path d="M108 58h184v124H108z" fill="#5ce1e6" opacity=".85"/><path d="M60 200h280l28 48H32z" fill="#e8e6ff"/>`+rep(3,r=>rep(11,i=>`<rect x="${82-r*7+i*(22+r*1.2)}" y="${207+r*12}" width="17" height="8" rx="2" fill="#56527d"/>`))+`<g transform="rotate(-38 320 150)"><rect x="308" y="70" width="24" height="90" rx="10" fill="#ffc857"/><rect x="315" y="160" width="10" height="80" fill="#d9dcea"/></g>`),
+()=>scene("#1d1a52","#0d0b2b",rep(10,i=>`<circle cx="34" cy="${50+i*23}" r="3" fill="#56527d"/><rect x="${52+i%3*22}" y="${45+i*23}" width="${70+i*37%120}" height="10" rx="5" fill="${["#5ce1e6","#ffc857","#ff6f91","#b9b5e6"][i%4]}"/><rect x="${132+i%3*22+i*37%120}" y="${45+i*23}" width="${30+i*29%70}" height="10" rx="5" fill="#46419a"/>`)),
+()=>scene("#1677a8","#082a4a",`<circle cx="330" cy="55" r="28" fill="#ffc857"/><path d="M0 200q50-26 100 0t100 0 100 0 100 0v100H0z" fill="#5ce1e6" opacity=".55"/><path d="M0 232q50-24 100 0t100 0 100 0 100 0v68H0z" fill="#5ce1e6"/><rect x="190" y="90" width="12" height="180" fill="#e8e6ff"/><rect x="166" y="80" width="60" height="42" rx="8" fill="#f4f2ff"/><circle cx="196" cy="101" r="9" fill="#ff6f91"/>`+rep(3,i=>`<path d="M${150-i*26} ${75-i*9}q-16 26 0 52M${242+i*26} ${75-i*9}q16 26 0 52" fill="none" stroke="#fff" stroke-width="5" opacity="${1-i*.25}"/>`)),
+()=>scene("#3b2a86","#120e38",`<path d="M40 105H360" stroke="#ff6f91" stroke-width="4" stroke-dasharray="10 8"/>`+rep(7,i=>`<rect x="${52+i*44}" y="${[150,120,70,95,55,135,170][i]}" width="28" height="${250-[150,120,70,95,55,135,170][i]}" rx="6" fill="${[150,120,70,95,55,135,170][i]<105?"#ff6f91":"#5ce1e6"}"/>`)+`<path d="M205 20l-30 48h24l-10 40 40-56h-26l14-32z" fill="#ffc857"/>`),
+()=>scene("#0f6b5c","#10133f",rep(7,i=>`<path d="M${200-(20+i*17)} ${190+i*4}V150a${20+i*17} ${20+i*17} 0 0 1 ${40+i*34} 0v${20+i*9}" fill="none" stroke="${i%2?"#ffc857":"#5ce1e6"}" stroke-width="7" stroke-linecap="round"/>`))];
+const pic=p=>p.image?`<img src="${esc(p.image)}" alt="${esc(p.caption||p.title)}">`:ART[p.art]();
+
+$("name").textContent=$("brand").textContent=ME.name;$("headline").textContent=ME.headline;$("about").textContent=ME.about;
+$("heroLinks").innerHTML=`<a class="btn gold" href="#gallery">See my work</a>`+link("GitHub",ME.github);
+
+// network map: you in the middle, each section a device on the network
+const NODES=[["Experience","experience",50,12,"#ff6f91"],["Publications","publications",83,31,"#ff9f5a"],["Projects","projects",83,69,"#5ce1e6"],["Gallery","gallery",50,88,"#ffc857"],["Journey","journey",17,69,"#a98bff"],["Contact","contact",17,31,"#5cf2a0"]];
+$("map").innerHTML=`<svg viewBox="0 0 100 100" aria-hidden="true">${NODES.map((n,i)=>{const m=NODES[(i+1)%6];return `<path d="M${n[2]} ${n[3]}L${m[2]} ${m[3]}" stroke="#38347f" stroke-width=".4" fill="none"/><path d="M50 50L${n[2]} ${n[3]}" stroke="${n[4]}" stroke-width=".7" opacity=".45"/><path class="flow" d="M50 50L${n[2]} ${n[3]}" stroke="${n[4]}" stroke-width="2" vector-effect="non-scaling-stroke" style="stroke-width:6px;animation-delay:-${i*.3}s"/>`}).join("")}</svg><div class="core">${ME.face?`<img src="${esc(ME.face)}" alt="${esc(ME.name)}">`:esc(ME.initials)}</div>`+NODES.map(n=>`<a class="node" href="#${n[1]}" style="left:${n[2]}%;top:${n[3]}%;--c:${n[4]}">${n[0]}</a>`).join("");
+
+if($("pubs"))$("pubs").innerHTML=PUBS.map(p=>`<article class="paper"><h3>${esc(p.title)}</h3><span>${esc(p.where)}, ${p.year}</span>${link("Read paper",p.link)}</article>`).join("");
+$("work").innerHTML=PROJECTS.map(p=>`<article>${pic(p)}<div class="t"><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div><div class="row">${p.live?link("Live project",p.live,"gold"):""}${p.code?link("Source code",p.code):""}</div></div></article>`).join("");
+JOURNEY.forEach(j=>$("path").insertAdjacentHTML("beforeend",`<div class="stop"><b>${j.year}</b>${esc(j.text)}</div>`));
+const mail=(subject)=>ME.email?`mailto:${ME.email}?subject=${encodeURIComponent(subject)}`:"";
+const wa=text=>ME.whatsapp?`https://wa.me/${ME.whatsapp}?text=${encodeURIComponent(text)}`:"";
+$("forProject").innerHTML=link("Email about a project",mail("Project enquiry"))+link("WhatsApp",wa("Hello, I have a project for you."));
+$("forJob").innerHTML=link("Email a job offer",mail("Job opportunity"))+link("WhatsApp",wa("Hello, I have a job opportunity for you."));
+$("contacts").innerHTML=`<button class="btn cv" type="button">Download my CV</button>`+link("GitHub",ME.github)+link("LinkedIn",ME.linkedin)+(ME.email?`<span>${esc(ME.email)}</span>`:"");
+$("portrait").innerHTML=ME.photo?`<img src="${esc(ME.photo)}" alt="Portrait of ${esc(ME.name)}">`:`<span>${esc(ME.initials)}</span>`;
+// show initials until the picture file is uploaded
+document.querySelectorAll("#portrait img,.core img").forEach(img=>{const fail=()=>{img.parentElement.textContent=ME.initials};img.onerror=fail;if(img.complete&&!img.naturalWidth)fail()});
+$("story").innerHTML=ME.story.map(p=>`<p>${esc(p)}</p>`).join("");
+$("xp").innerHTML=EXPERIENCE.map(x=>`<article class="job"><div class="when">${esc(x.when)}</div><div><h3>${esc(x.role)}</h3><h4>${esc(x.org)}</h4><p>${esc(x.text)}</p>${x.points.length?`<ul>${x.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}</div></article>`).join("");
+const tags=l=>`<div class="tags">${l.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`;
+$("areas").innerHTML=EXPERTISE.map(a=>`<article class="area"><h3>${esc(a.title)}</h3><p>${esc(a.text)}</p>${tags(a.tags)}</article>`).join("");
+$("edu").innerHTML=EDUCATION.map(e=>`<article class="degree"><b>${e.year}</b><h3>${esc(e.title)}</h3><p>${esc(e.org)}</p><p><b>${esc(e.grade)}</b></p></article>`).join("");
+$("certs").innerHTML=TRAINING.map(t=>`<article class="cert"><h3>${esc(t.title)}</h3><p>${esc(t.org)}, ${esc(t.year)}</p></article>`).join("");
+if(!PUBS.length)$("pubs").innerHTML='<article class="paper"><h3>No publications yet</h3><span>Articles and research papers will be listed here as they are released.</span></article>';
+$("wins").innerHTML=ACHIEVEMENTS.map(a=>`<article class="win"><b>${a.year}</b><h3>${esc(a.title)}</h3><p>${esc(a.detail)}</p>${a.link?`<p><a href="${esc(a.link)}" target="_blank" rel="noopener">View proof</a></p>`:""}</article>`).join("");
+
+// The CV is built from the same lists as the page, at the moment it is asked for
+function cvBlocks(){
+ const join=(...x)=>x.filter(Boolean).join(" | ");
+ return [
+  ["Profile",[ME.about]],
+  ["Achievements",ACHIEVEMENTS.map(a=>join(a.year==="20+"?`20+ ${a.title}`:a.year==="2022"?`2022: ${a.title}`:a.title,a.detail,a.link))],
+  ["Experience",EXPERIENCE.flatMap(x=>[`${x.role}, ${x.org} (${x.when})`,...(x.points.length?x.points:[x.text]).map(p=>"- "+p)])],
+  ["Education",EDUCATION.map(e=>`${e.year}: ${e.title}, ${e.org}. ${e.grade}.`)],
+  ["Skills",EXPERTISE.map(a=>`${a.title}: ${a.tags.join(", ")}`)],
+  ["Projects",PROJECTS.map(p=>join(`${p.title}: ${p.summary}`,p.live,p.code))],
+  ["Training and certifications",TRAINING.map(t=>`${t.title}, ${t.org} (${t.year})`)],
+  ["Publications",PUBS.map(p=>join(p.title,p.where,p.year,p.link))]
+ ].filter(b=>b[1].length);
+}
+const contactLine=()=>[ME.email,ME.whatsapp&&"+"+ME.whatsapp,ME.github,ME.linkedin].filter(Boolean).join(" | ");
+const cvText=()=>[ME.name,ME.tag,contactLine(),...cvBlocks().flatMap(([h,l])=>["",h.toUpperCase(),...l])].join("\n");
+function cvPdf(){
+ const d=new jspdf.jsPDF({unit:"mm",format:"a4"});let y=20;
+ const put=(t,size,style,gap)=>{d.setFont("helvetica",style);d.setFontSize(size);for(const line of d.splitTextToSize(String(t),174)){if(y>280){d.addPage();y=20}d.text(line,18,y);y+=size*.47}y+=gap};
+ put(ME.name,22,"bold",1);put(ME.tag,11,"normal",0);if(contactLine())put(contactLine(),10,"normal",0);
+ for(const [h,l] of cvBlocks()){y+=4;put(h,13,"bold",0);d.line(18,y-3,192,y-3);y+=2;l.forEach(t=>put(t,11,"normal",1))}
+ return d.output("blob");
+}
+const downloadsReady=window.claude&&window.claude.use?window.claude.use("downloads"):null;
+let downloads=null;if(downloadsReady)downloadsReady.then(x=>downloads=x);
+function preview(note){$("cvnote").textContent=note;$("cvtext").textContent=cvText();if(!$("cvbox").open)$("cvbox").showModal()}
+async function getCv(){
+ const filename=(ME.name.replace(/[^\p{L}\p{N} ]/gu,"").trim()||"My")+" CV.pdf";
+ if(!window.jspdf)return preview("The PDF maker did not load. Copy the text instead.");
+ if(downloads){try{await downloads.save({filename,data:cvPdf()})}catch(e){if(e.code!=="declined")preview("The download did not work here. Copy the text instead.")}return}
+ if(window.claude)return preview("Downloading is not available in this view. You can copy the CV text.");
+ const a=document.createElement("a");a.href=URL.createObjectURL(cvPdf());a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+document.addEventListener("click",e=>{if(e.target.closest(".cv"))getCv()});
+$("cvclose").onclick=()=>$("cvbox").close();
+$("cvcopy").onclick=()=>navigator.clipboard.writeText($("cvtext").textContent).then(()=>$("cvcopy").textContent="Copied",()=>$("cvnote").textContent="Select the text and copy it.");
+
+$("yr").textContent=new Date().getFullYear();
+function light(){
+ const r=$("path").getBoundingClientRect(),h=Math.max(0,Math.min(r.height,innerHeight*.7-r.top));
+ $("lit").style.height=h+"px";
+ document.querySelectorAll(".stop").forEach(s=>s.classList.toggle("on",s.offsetTop+30<h));
+}
+addEventListener("scroll",light,{passive:true});addEventListener("resize",light);light();
+
+let shown=PHOTOS,at=0;
+function wall(cat){
+ shown=PHOTOS.filter(p=>cat==="All"||p.cat===cat);
+ const size=(p,i)=>p.image?"photo big":cat!=="All"?"wide":["wide","big","","","wide","wide"][(i+5)%6];
+ $("wall").innerHTML=shown.map((p,i)=>`<button class="shot ${size(p,i)}" data-i="${i}">${pic(p)}<small>${esc(p.caption)}</small></button>`).join("");
+}
+$("filters").innerHTML=["All",...new Set(PHOTOS.map(p=>p.cat))].map(c=>`<button class="btn" aria-pressed="${c==="All"}">${esc(c)}</button>`).join("");
+$("filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;[...$("filters").children].forEach(c=>c.setAttribute("aria-pressed",c===b));wall(b.textContent)};
+function show(i){at=(i+shown.length)%shown.length;const p=shown[at];$("big").innerHTML=pic(p);$("cap").textContent=p.caption+" ("+p.cat+")";if(!$("box").open)$("box").showModal()}
+$("wall").onclick=e=>{const b=e.target.closest(".shot");if(b)show(+b.dataset.i)};
+$("prev").onclick=()=>show(at-1);$("next").onclick=()=>show(at+1);$("close").onclick=()=>$("box").close();
+$("box").onkeydown=e=>{if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)};
+wall("All");
+</script>
+</body>
+</html>
