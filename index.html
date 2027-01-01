@@ -21,6 +21,8 @@ a{color:var(--cyan)}button{font:inherit;color:inherit;cursor:pointer}:focus-visi
 .btn.gold{background:var(--gold);border-color:var(--gold);color:#1b1640}.btn.off{border-style:dashed;color:var(--muted);cursor:default}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* write-ups run flush on both sides; words hyphenate so the spacing stays even */
+.hero p,.story p,.job p,.job li,.area p,.win p,.proj p,.lede+.xp p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 </style>
 </head>
 <body>
@@ -431,16 +433,26 @@ function cvBlocks(){
   ["Skills",EXPERTISE.map(a=>`${a.title}: ${a.tags.join(", ")}`)],
   ["Projects",PROJECTS.map(p=>join(`${p.title}: ${p.summary}`,p.live,p.code))],
   ["Training and certifications",TRAINING.map(t=>`${t.title}, ${t.org} (${t.year})`)],
-  ["Publications",PUBS.map(p=>join(p.title,p.where,p.year,p.link))]
+  ["Publications",PUBS.map(p=>join(p.title,p.where,p.year,p.link))],
+  ["References",["Available on request."]]
  ].filter(b=>b[1].length);
 }
 const contactLine=()=>[ME.email,ME.whatsapp&&"+"+ME.whatsapp,ME.github,ME.linkedin].filter(Boolean).join(" | ");
 const cvText=()=>[ME.name,ME.tag,contactLine(),...cvBlocks().flatMap(([h,l])=>["",h.toUpperCase(),...l])].join("\n");
 function cvPdf(){
  const d=new jspdf.jsPDF({unit:"mm",format:"a4"});let y=20;
- const put=(t,size,style,gap)=>{d.setFont("helvetica",style);d.setFontSize(size);for(const line of d.splitTextToSize(String(t),174)){if(y>280){d.addPage();y=20}d.text(line,18,y);y+=size*.47}y+=gap};
+ // write-ups are justified: every line but the last is stretched to the right margin
+ const put=(t,size,style,gap)=>{d.setFont("helvetica",style);d.setFontSize(size);
+  const bullet=String(t).startsWith("- "),x=bullet?22:18,w=192-x,lines=d.splitTextToSize(bullet?String(t).slice(2):String(t),w);
+  lines.forEach((line,i)=>{if(y>280){d.addPage();y=20}
+   if(bullet&&!i)d.text("-",18,y);
+   const words=line.trim().split(/\s+/),space=(w-words.reduce((n,o)=>n+d.getTextWidth(o),0))/(words.length-1);
+   if(i<lines.length-1&&words.length>1&&space<d.getTextWidth(" ")*3.5){let cx=x;words.forEach(o=>{d.text(o,cx,y);cx+=d.getTextWidth(o)+space})}
+   else d.text(line,x,y);
+   y+=size*.47});
+  y+=gap};
  put(ME.name,22,"bold",1);put(ME.tag,11,"normal",0);if(contactLine())put(contactLine(),10,"normal",0);
- for(const [h,l] of cvBlocks()){y+=4;put(h,13,"bold",0);d.line(18,y-3,192,y-3);y+=2;l.forEach(t=>put(t,11,"normal",1))}
+ for(const [h,l] of cvBlocks()){y+=4;if(y>262){d.addPage();y=20}put(h,13,"bold",0);d.line(18,y-3,192,y-3);y+=2;l.forEach(t=>put(t,11,"normal",1))}
  return d.output("blob");
 }
 const downloadsReady=window.claude&&window.claude.use?window.claude.use("downloads"):null;
